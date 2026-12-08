@@ -1,0 +1,38 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"fundraiserunsubscribe-desc": "El parméte a l’utensa de jestir łe so iscrision a łe mailing list de racołta fondi configurà",
+	"fundraiserunsubscribe-query": "Sito seguro de vołer descrìvar '''''$1'''''?",
+	"fundraiserunsubscribe-info": "Cusì te sarè descrito da łe e-mail che ła Wikimedia Foundation ła te manda cofà donador. Te podarè ncora risévar e-mail a sto indiriso se el xe asoçià a un conto inte uno dei nostri projeti. Se te ghe domande, contata [mailto:$1 $1].",
+	"fundraiserunsubscribe-submit": "Descrivite",
+	"fundraiserunsubscribe-cancel": "Anuła",
+	"fundraiserunsubscribe-errormsg": "Se ga verifegà un eror durante el tentativo de ełaborar ła to richiesta. Contata [mailto:$1 $1].",
+	"fundraiserunsubscribe-success": "Te sì stà cavà via da ła nostra lista de posta.",
+	"fundraiserunsubscribe-sucesswarning": "I canbiamenti i podarìa métarghe fin a cuatro (4) jorni par ciapar efeto. Ne scuzemo se te rìsevi e-mail in sto parìodo. Se te ghe domande, contata [mailto:$1 $1].",
+	"fundraisersubscribe-fail": "Se ga verifegà un eror durante el tentativo de ełaborar ła to richiesta. Contata [mailto:$1 $1].",
+	"fundraisersubscribe-success": "Grassie!",
+	"fundraisersubscribe-opt-in-continue-001": "Sì, me iscrivo",
+	"fundraisersubscribe-page-title-001": "Wiki Loves Earth",
+	"fundraisersubscribe-page-subtitle-001": "Scopri i segreti del nostro mondo naturałe che se cata su Wikimedia Commons. Esplora łe 15 foto mijołi del 2018, scatà, condivize e sielte dai vołontari Wikimedia.",
+	"fundraisersubscribe-privacy-text-001": "In ogni e-mail che te risévi te catarè na maniera fàsiłe par descreverte. Łe to informasion łe xe tratà in conformità co ła nostra [$1 informativa su ła privacy dei donadori].",
+	"fundraisersubscribe-photo-credit": "de $1",
+	"fundraisersubscribe-photo-caption-M69961168": "Morse in posa su l’ìzoła de Northbrook. Parco nasionałe de l’Àrtego ruso. Ła foto ła xe stà scatà inte ła spedision «In te łe inpronte de do capitani» de łe asosiasion pal patrimonio marìtemo",
+	"fundraisersubscribe-photo-caption-M69960916": "Bazałto cołonare dopo el tramonto a capo Stolbchaty, ìzoła de Kunashir, rizerva naturałe de łe Curiłi, Rusia",
+	"fundraisersubscribe-photo-caption-M68724727": "Formasion rocioza de Meteora co monasteri in sima",
+	"fundraisersubscribe-photo-caption-M68822431": "Parco nasionałe de Tassili n’Ajjer, Alzerìa",
+	"fundraisersubscribe-photo-caption-M69954711": "Riva del łago sałà Elton, oblast’ de Volgograd, Rusia",
+	"fundraisersubscribe-photo-caption-M69692176": "Gypaetus barbatus in voło. Parco nasionałe del Gran Paradizo",
+	"fundraisersubscribe-photo-caption-M69116544": "Autuno nel pien del so spłendor inte ła vałe de Hunza Altit, Gilgit-Baltistan",
+	"fundraisersubscribe-photo-caption-M69591978": "El piro-piro boscherecio (Tringa glareola) el xe un picenin limìcoło inte el Bangabandhu Sheikh Mujib Safari Park",
+	"fundraisersubscribe-photo-caption-M69594652": "Parco nasionałe de Satchari",
+	"fundraisersubscribe-photo-caption-M69924253": "Sipreso de łe pałù (Taxodium distichum) vizin a Sukko, teritorio de Krasnodar, Rusia",
+	"fundraisersubscribe-photo-caption-M69595567": "Storno da coa castagna, Sturnia malabarica, parco nasionałe de Satchari",
+	"fundraisersubscribe-photo-caption-M70051605": "Parco nasionałe de Hoggar, Assekrem, Tamanrasset, Alzerìa",
+	"fundraisersubscribe-photo-caption-M70155469": "Tramonto a Baixa Grande, na oazi in mezo al parco nasionałe Lençóis Maranhenses",
+	"fundraisersubscribe-photo-caption-M69609122": "Phoenicopterus roseus sul łago de Tunizi",
+	"fundraisersubscribe-photo-caption-M69961161": "Ìzoła Bell de ła Tera de Francesco Jòzef e Eira Lodge de ła spedision de Benjamin Leigh Smith, parco nasionałe de l’Àrtego ruso. Ła foto ła xe stà scatà inte ła spedision «In te łe inpronte de do capitani» de łe asosiasion pal patrimonio marìtemo",
+	"fundraisersubscribe-photo-license": "Tute łe imàjini łe xe rilasà soto ła licensa [$1 Creative Commons Atribusion-Condividi a ła stesa maniera 4.0 Internasionałe]."
+}
