@@ -21,6 +21,7 @@
  * @file
  */
 
+use MediaWiki\Context\IContextSource;
 use Twig\Loader\LoaderInterface;
 
 /**

@@ -22,6 +22,8 @@
  * @file
  */
 
+use MediaWiki\Context\IContextSource;
+
 /**
  * Wrapper around the Twig templating engine that allows MW code to easily integrate HTML templates.
  * Those templates can also easily call MW templates and code in turn. This is not the safest thing

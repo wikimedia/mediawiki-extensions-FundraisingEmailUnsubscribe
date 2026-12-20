@@ -19,6 +19,8 @@
  * @file
  */
 
+use MediaWiki\Parser\Sanitizer;
+
 /**
  * Handler for opt-in links sent to re-permission lists
  */

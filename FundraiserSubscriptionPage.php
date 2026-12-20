@@ -1,6 +1,7 @@
 <?php
 
 use MediaWiki\Session\SessionManager;
+use MediaWiki\SpecialPage\SpecialPage;
 
 /**
  * Base class for special pages that process email opt-in and unsubscribe requests.
