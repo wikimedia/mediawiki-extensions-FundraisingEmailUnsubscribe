@@ -1,8 +1,39 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"fundraisersubscribe-success": "شکریہ!"
+	"fundraiserunsubscribe-desc": "ورتیندڑاں کوں ترتیب ݙتی ڳئی چندہ ڈاک فہرستاں وچ اپݨی رکنیت سنبھالݨ دی اجازت ݙیندا ہے",
+	"fundraiserunsubscribe-query": "کیا تساں یقینی طور تے '''''$1''''' دی رکنیت ختم کرݨ چاہندے ہو؟",
+	"fundraiserunsubscribe-info": "ایہ تہاکوں وکی میڈیا فاؤنڈیشن ولوں عطیہ دہندہ دے طور تے بھیجیاں ونڄݨ آلیاں ای میلاں توں خارج کر ݙیسے۔ جے ایہ ای میل پتہ ساݙے منصوبیاں وچوں کہیں تے کھاتے نال جڑیا ہویا ہے تاں تہاکوں ایں ای میل پتے تے ول وی ای میلاں مل سڳدیاں ہن۔ جے تہاݙے کوئی سوال ہن تاں مہربانی کر تے [mailto:$1 $1] تے رابطہ کرو۔",
+	"fundraiserunsubscribe-submit": "رکنیت ختم کرو",
+	"fundraiserunsubscribe-cancel": "جائزہ گھنو",
+	"fundraiserunsubscribe-errormsg": "تساݙی درخواست تے عمل کرݨ دی کوشش وچ ہک خرابی تھئی ہے۔ مہربانی کر تے [mailto:$1 $1] نال رابطہ کرو۔",
+	"fundraiserunsubscribe-success": "تہاکوں کامیابی نال ساݙی میلنگ لسٹ توں ہٹا ݙتا ڳیا ہے۔",
+	"fundraiserunsubscribe-sucesswarning": "مہربانی کر کے تبدیلیاں لاگو تھیوݨ کیتے چار (4) ݙینہہ تئیں اجازت ݙیو۔ اساں ایں ویلے دے دوران تہاکوں ملݨ آلیاں کہیں وی ای میلاں تے معذرت خواہ ہاں۔ جے تہاݙے کوئی سوال ہوون، مہربانی کر کے [mailto:$1 $1] نال رابطہ کرو۔",
+	"fundraisersubscribe-fail": "تہاݙی درخواست تے کارروائی دی کوشش دے دوران خرابی تھئی ہے۔ مہربانی کر کے [mailto:$1 $1] نال رابطہ کرو۔",
+	"fundraisersubscribe-success": "شکریہ!",
+	"fundraisersubscribe-opt-in-continue-001": "اوہ تبدیلیاں لکاؤ",
+	"fundraisersubscribe-page-title-001": "مستحکم ورژن وچ زیر التوا تبدیلیاں دی نمائش تبدیل کرو",
+	"fundraisersubscribe-page-subtitle-001": "ساریاں زیر التوا تبدیلیاں ݙیکھو",
+	"fundraisersubscribe-privacy-text-001": "تہاکوں ملݨ آلی ہر ای میل وچ ان سبسکرائب دا آسان اختیار شامل ہوسی۔ تہاݙی معلومات ساݙی [$1 عطیہ دہندہ رازداری پالیسی] دے مطابق سنبھالی ویندی ہے۔",
+	"fundraisersubscribe-photo-credit": "$1 ولوں",
+	"fundraisersubscribe-photo-caption-M69961168": "نارتھ بروک جزیرے تے لیٹے والرس۔ روسی آرکٹک قومی پارک۔ اے تصویر میری ٹائم ہیریٹیج ایسوسی ایشنز دی طرف توں دو کپتاناں دے نقش قدم تے مہم دے حصے دے طور تے گھدی ڳئی ہئی",
+	"fundraisersubscribe-photo-caption-M69960916": "کیپ اسٹولبچاتی، کناشیر جزیرہ، کرلس نیچر ریزرو، روس وچ غروب آفتاب دے بعد کالم دار بیسالٹ",
+	"fundraisersubscribe-photo-caption-M68724727": "میٹیورا چٹان دی تشکیل جیندے اتے خانقاہاں ہن",
+	"fundraisersubscribe-photo-caption-M68822431": "تاسیلی ناجیر قومی پارک، الجزائر",
+	"fundraisersubscribe-photo-caption-M69954711": "نمک جھیل ایلٹن دا کنارہ، وولگوگراد اوبلاست، روس",
+	"fundraisersubscribe-photo-caption-M69692176": "اڑان وچ Gypaetus barbatus۔ گرین پیراڈیسو قومی پارک",
+	"fundraisersubscribe-photo-caption-M69116544": "ہنزہ التت وادی، گلگت بلتستان دی وادی وچ خزاں اپݨے عروج تے",
+	"fundraisersubscribe-photo-caption-M69591978": "لکڑ سینڈپائپر (Tringa glareola) بنگا بندھو شیخ مجیب سفاری پارک وچ ہک نکی جہی ویڈر ہے",
+	"fundraisersubscribe-photo-caption-M69594652": "ساتچاری قومی پارک",
+	"fundraisersubscribe-photo-caption-M69924253": "سکو، کراسنودار کرائی، روس دے نیڑے دلدلی سائپرس (Taxodium distichum)",
+	"fundraisersubscribe-photo-caption-M69595567": "شاہ بلوط دم آلی سٹارلنگ، Sturnia malabarica، ساتچاری قومی پارک",
+	"fundraisersubscribe-photo-caption-M70051605": "ہوگار قومی پارک، اسیکریم، تمنراست، الجزائر",
+	"fundraisersubscribe-photo-caption-M70155469": "بائیکسا گرانڈے وچ غروب آفتاب، قومی پارک Lençóis Maranhenses دے وچکار ہک نخلستان",
+	"fundraisersubscribe-photo-caption-M69609122": "تیونس دی جھیل تے Phoenicopterus roseus",
+	"fundraisersubscribe-photo-caption-M69961161": "فرانز جوزف لینڈ دا بیل جزیرہ تے بنجمن لی سمتھ مہم دا ایرا لاج، روسی آرکٹک قومی پارک۔ اے تصویر میری ٹائم ہیریٹیج ایسوسی ایشنز دی طرف توں دو کپتاناں دے نقش قدم تے مہم دے حصے دے طور تے گھدی ڳئی ہئی",
+	"fundraisersubscribe-photo-license": "ساریاں تصویراں [$1 Creative Commons Attribution-Share Alike 4.0 International] لائسنس دے تحت لائسنس یافتہ ہن۔"
 }
